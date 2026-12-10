@@ -36,15 +36,6 @@
 <a href="https://github.com/mobasaradev"><img align="center" width="48%" src="https://github-readme-stats.vercel.app/api?username=mobasaradev&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="mobasaradev's github profile" /></a> | <a href="https://github.com/mobasaradev"><img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobasaradev&layout=compact&theme=buefy&hide_border=true" /></a> |
 
 
-### Top Repositories
-
-<a href="https://github.com/mobasaradev">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mobasaradev&repo=eco_shop&theme=buefy" />
-</a>
-<a href="https://github.com/mobasaradev">
-  <img align="center"  width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mobasaradev&repo=Provider-State-Management&theme=buefy" />
-</a>
-
 
 <br/><br/>
 <a href="https://linkedin.com/in/mobasaradev">
